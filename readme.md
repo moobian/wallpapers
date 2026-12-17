@@ -41,30 +41,30 @@ Download and copy to your desktop backgrounds folder. Use your chosen desktop en
     <td width="20%"><img src="./wallpapers/castle-sea-witch-3440-1440.jpg" width="100%"></td>    
   </tr>
   <tr>
-    <td width="20%"><img src="./wallpapers/coastline-castle-daytime-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/coastline-castle-evening-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/coastline-daytime-dinosaurs-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/coastline-daytime-dinosaurs-painting-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/coastline-sunset-3440-1440.jpg" width="100%"></td> 
+    <td width="20%"><img src="./wallpapers/cliffs-pterosaurs-day-3440-1440.jpg" width="100%"></td>  
+    <td width="20%"><img src="./wallpapers/cliffs-pterosaurs-night-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/coastline-castle-day-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/coastline-castle-night-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/coastline-dinosaurs-day-3440-1440.jpg" width="100%"></td>
   </tr>
   <tr>
-    <td width="20%"><img src="./wallpapers/coastline-sunset-dinosaurs-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/coastline-sunset-dinosaurs-painting-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/coastline-dinosaurs-night-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/coastline-sunset-3440-1440.jpg" width="100%"></td>
     <td width="20%"><img src="./wallpapers/dinosaurs-forest-edge-river-daytime-3440-1440.jpg" width="100%"></td>
     <td width="20%"><img src="./wallpapers/dinosaurs-forest-edge-river-evening-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/forest-dense-sunlight-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/forest-dense-day-3440-1440.jpg" width="100%"></td>
   </tr>
   <tr>
-    <td width="20%"><img src="./wallpapers/forest-dense-evening-3440-1440.jpg" width="100%"></td> 
+    <td width="20%"><img src="./wallpapers/forest-dense-night-3440-1440.jpg" width="100%"></td> 
     <td width="20%"><img src="./wallpapers/forest-sauropods-day-3440-1440.jpg" width="100%"></td>
     <td width="20%"><img src="./wallpapers/forest-sauropods-dusk-3440-1440.jpg" width="100%"></td>
     <td width="20%"><img src="./wallpapers/forest-sauropods-night-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/forest-stream-morning-dinosaurs-3440-1440.jpg" width="100%"></td> 
+    <td width="20%"><img src="./wallpapers/forest-stream-dinosaurs-day-3440-1440.jpg" width="100%"></td> 
   </tr>
   <tr>
-    <td width="20%"><img src="./wallpapers/forest-stream-evening-dinosaurs-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/forest-waterfall-daytime-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/forest-waterfall-nighttime-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/forest-stream-dinosaurs-night-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/forest-waterfall-day-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/forest-waterfall-night-3440-1440.jpg" width="100%"></td>
     <td width="20%"><img src="./wallpapers/himalayas-glacier-3440-1440.jpg" width="100%"></td>
     <td width="20%"><img src="./wallpapers/himalayas-glacier-evening-3440-1440.jpg" width="100%"></td> 
   </tr>
@@ -77,8 +77,8 @@ Download and copy to your desktop backgrounds folder. Use your chosen desktop en
   </tr>
   <tr>
     <td width="20%"><img src="./wallpapers/ice-age-rhinos-mammoths-tiger-evening-2-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/mountain-lake-daytime-3440-1440.jpg" width="100%"></td>
-    <td width="20%"><img src="./wallpapers/mountain-lake-nighttime-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/mountain-lake-day-3440-1440.jpg" width="100%"></td>
+    <td width="20%"><img src="./wallpapers/mountain-lake-night-3440-1440.jpg" width="100%"></td>
     <td width="20%"><img src="./wallpapers/sci-fi-astronaut-crystal-planet-3440-1440.jpg" width="100%"></td>
     <td width="20%"><img src="./wallpapers/sci-fi-astronaut-distant-planet-3440-1440.jpg" width="100%"></td> 
   </tr>
